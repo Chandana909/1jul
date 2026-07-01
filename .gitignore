@@ -1,0 +1,17 @@
+# Credentials — never commit these
+screener_creds.json
+
+# Cached annual-report PDFs (large binary files)
+pdf_cache/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated Excel output files
+*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
